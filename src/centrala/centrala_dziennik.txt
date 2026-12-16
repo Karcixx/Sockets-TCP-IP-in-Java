@@ -1,0 +1,31 @@
+[2026-12-17 00:06:08] [INFO] Centrala uruchomiona na porcie 5000 (stan początkowy: ROZBROJONY, T=5s, timeout 3T=15s)
+[2026-12-17 00:08:14] [INFO] Zarejestrowano czujnik R1 [strefa=salon, adres=localhost:4500], przekazano stan: ROZBROJONY
+[2026-12-17 00:09:07] [INFO] Zarejestrowano czujnik R2 [strefa=kuchnia, adres=localhost:4098], przekazano stan: ROZBROJONY
+[2026-12-17 00:09:22] [WARN] Odrzucono rejestrację – identyfikator 'R2' jest już zajęty przez aktywny czujnik (localhost:1024).
+[2026-12-17 00:09:26] [WARN] Odrzucono rejestrację – identyfikator 'R2' jest już zajęty przez aktywny czujnik (localhost:1024).
+[2026-12-17 00:09:33] [INFO] Zarejestrowano czujnik R3 [strefa=kuchnia, adres=localhost:1024], przekazano stan: ROZBROJONY
+[2026-12-17 00:11:09] [ALARM] !!! ALARM AKTYWNY !!! BRAK ŁĄCZNOŚCI (awaria/sabotaż) – czujnik R1 (strefa: salon), brak sygnału życia przez >15s (wpisz 'potwierdz', aby potwierdzić alarm)
+[2026-12-17 00:11:19] [INFO] Operator potwierdził i wyciszył alarm (ostatnia przyczyna: BRAK ŁĄCZNOŚCI (awaria/sabotaż) – czujnik R1 (strefa: salon), brak sygnału życia przez >15s).
+[2026-12-17 00:12:18] [INFO] Zmieniono stan systemu na: UZBROJONY. Rozsyłanie polecenia UZBROJ do czujników...
+[2026-12-17 00:12:18] [INFO] Dostarczono UZBROJ do czujnika R2 (localhost:4098) -> OK
+[2026-12-17 00:12:18] [INFO] Dostarczono UZBROJ do czujnika R3 (localhost:1024) -> OK
+[2026-12-17 00:12:18] [INFO] Dostarczono UZBROJ do czujnika R1 (localhost:4500) -> OK
+[2026-12-17 00:12:24] [INFO] Zmieniono stan systemu na: ROZBROJONY. Rozsyłanie polecenia ROZBROJ do czujników...
+[2026-12-17 00:12:24] [INFO] Dostarczono ROZBROJ do czujnika R2 (localhost:4098) -> OK
+[2026-12-17 00:12:24] [INFO] Dostarczono ROZBROJ do czujnika R3 (localhost:1024) -> OK
+[2026-12-17 00:12:24] [INFO] Dostarczono ROZBROJ do czujnika R1 (localhost:4500) -> OK
+[2026-12-17 00:12:41] [INFO] Zmieniono stan systemu na: UZBROJONY. Rozsyłanie polecenia UZBROJ do czujników...
+[2026-12-17 00:12:41] [INFO] Dostarczono UZBROJ do czujnika R2 (localhost:4098) -> OK
+[2026-12-17 00:12:41] [INFO] Dostarczono UZBROJ do czujnika R3 (localhost:1024) -> OK
+[2026-12-17 00:12:41] [INFO] Dostarczono UZBROJ do czujnika R1 (localhost:4500) -> OK
+[2026-12-17 00:12:46] [ALARM] !!! ALARM AKTYWNY !!! WYKRYTO RUCH – czujnik R3 (strefa: kuchnia) (wpisz 'potwierdz', aby potwierdzić alarm)
+[2026-12-17 00:12:57] [INFO] Operator potwierdził i wyciszył alarm (ostatnia przyczyna: WYKRYTO RUCH – czujnik R3 (strefa: kuchnia)).
+[2026-12-17 00:15:44] [INFO] Odzyskano łączność z czujnikiem R1 (salon) -> stan OK
+[2026-12-17 00:17:23] [ALARM] !!! ALARM AKTYWNY !!! BRAK ŁĄCZNOŚCI (awaria/sabotaż) – czujnik R2 (strefa: kuchnia), brak sygnału życia przez >15s (wpisz 'potwierdz', aby potwierdzić alarm)
+[2026-12-17 00:17:41] [INFO] Odzyskano łączność z czujnikiem R2 (kuchnia) -> stan OK
+[2026-12-17 00:19:52] [INFO] Operator potwierdził i wyciszył alarm (ostatnia przyczyna: BRAK ŁĄCZNOŚCI (awaria/sabotaż) – czujnik R2 (strefa: kuchnia), brak sygnału życia przez >15s).
+[2026-12-17 00:27:39] [INFO] Wyrejestrowano czujnik R1 (salon)
+[2026-12-17 00:27:42] [INFO] Wyrejestrowano czujnik R2 (kuchnia)
+[2026-12-17 00:27:45] [INFO] Wyrejestrowano czujnik R3 (kuchnia)
+[2026-12-17 00:27:49] [INFO] Zamykanie centrali...
+[2026-12-17 00:27:49] [INFO] Centrala została zatrzymana.
